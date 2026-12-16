@@ -50,7 +50,7 @@ jobs:
             TAG="$REF_NAME"
           fi
           if [ -z "$TAG" ]; then
-            META_VER="$(sed -n 's/.*version[[:space:]]*=[[:space:]]*"\([^"]*\)".*/\1/p' twstock.koplugin/_meta.lua | head -n 1)"
+            META_VER="$(sed -n 's/.*version[[:space:]]*=[[:space:]]*"\([^"]*\)".*/\1/p' zhuyin.koplugin/_meta.lua | head -n 1)"
             if [ -n "$META_VER" ]; then
               TAG="v${META_VER#v}"
             fi
@@ -59,7 +59,7 @@ jobs:
             TAG="$(git describe --tags --abbrev=0 2>/dev/null || true)"
           fi
           if [ -z "$TAG" ]; then
-            echo "No release tag found. Please specify a tag input or set version in twstock.koplugin/_meta.lua."
+            echo "No release tag found. Please specify a tag input or set version in zhuyin.koplugin/_meta.lua."
             exit 1
           fi
 
