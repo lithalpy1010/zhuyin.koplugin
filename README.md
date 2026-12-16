@@ -27,7 +27,3 @@
 
 - 本插件程式碼採 **MIT License** 釋出。
 - 詞庫資料源自開源專案 [McBopomofo (小麥注音)](https://github.com/openvanilla/McBopomofo)（MIT License）與 [OpenCC](https://github.com/BYVoid/OpenCC)（Apache-2.0 License）。
-
-## 自動打包與網頁建立 Release
-
-本專案內含 `.github/workflows/release.yml`，已針對 GitHub 網頁版操作最佳化：直接在 GitHub 網頁建立並發布 Release 時，會自動打包 `zhuyin.koplugin.zip` 並以 `--clobber` 附加至該 Release，不會與網頁建立 Release 衝突（亦支援 `git push` tag 與手動觸發 Actions）。
